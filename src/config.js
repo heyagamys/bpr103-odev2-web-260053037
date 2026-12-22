@@ -1,4 +1,4 @@
-export const API_ADRESI = "http://localhost:3000";
+export const API_ADRESI = "https://bpr103-odev2-api-260053037.onrender.com";
 
 export const KATEGORILER = [
   "kahve",
